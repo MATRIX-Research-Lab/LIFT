@@ -1,0 +1,12 @@
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+**/*.o
+**/*.so
+**/*.dll
+results/
+Icon?
+.DS_Store
+*.tar.gz
+LIFT.Rcheck/

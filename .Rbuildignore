@@ -1,0 +1,8 @@
+^LICENSE\.md$
+^README\.md$
+^environment\.yml$
+^conda-lock\.yml$
+^\.github$
+^.*\.Rproj$
+^\.Rproj\.user$
+^Icon.$

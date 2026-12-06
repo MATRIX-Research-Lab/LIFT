@@ -1,0 +1,12 @@
+name: lift-r
+channels:
+  - conda-forge
+dependencies:
+  - r-base>=4.3
+  - r-arrow
+  - r-duckdb
+  - r-dbi
+  - r-roxygen2
+  - r-testthat>=3.0.0
+  - r-rcmdcheck
+  - r-remotes

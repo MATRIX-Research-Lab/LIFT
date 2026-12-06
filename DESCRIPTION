@@ -1,0 +1,38 @@
+Package: LIFT
+Title: Lag Interaction Framework for Testing
+Version: 0.2.0
+Authors@R: c(
+    person("Samyam", "Aryal", role = "aut"),
+    person("Menglu", "Liang", email = "mliang23@umd.edu", role = c("aut", "cre")),
+    person("Rida", "Javed", email = "ridajaved25@gmail.com", role = "aut"),
+    person("Huang", "Lin", role = "aut"),
+    person("Amir", "Sapkota", role = "aut")
+  )
+Description: Tests whether a binary time-varying modifier changes the
+    distributed-lag association between a continuous exposure and an
+    outcome in time-stratified case-crossover data. Patient-day records are
+    aggregated to facility-day counts and fitted with conditional Poisson
+    regression (Armstrong, Gasparrini and Tobias (2014)
+    <doi:10.1186/1471-2288-14-122>) with facility-clustered sandwich
+    variance. A spline-projected Wald test and a cumulative-interaction test
+    are combined with the Cauchy combination test (Liu and Xie (2020)
+    <doi:10.1080/01621459.2018.1554485>); a circular block permutation test
+    is available.
+License: MIT + file LICENSE
+URL: https://github.com/MATRIX-Research-Lab/LIFT
+BugReports: https://github.com/MATRIX-Research-Lab/LIFT/issues
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+Depends:
+    R (>= 4.1)
+Imports:
+    arrow,
+    DBI,
+    duckdb,
+    splines,
+    stats,
+    utils
+Suggests:
+    testthat (>= 3.0.0)
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.1.0
